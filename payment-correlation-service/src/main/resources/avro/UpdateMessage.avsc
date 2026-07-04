@@ -1,0 +1,9 @@
+{
+  "type": "record",
+  "name": "UpdateMessage",
+  "namespace": "com.company.payment.avro",
+  "fields": [
+    {"name": "old_surrogate_key", "type": "string"},
+    {"name": "new_surrogate_key", "type": "string"}
+  ]
+}

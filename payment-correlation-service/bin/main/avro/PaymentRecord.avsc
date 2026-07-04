@@ -1,0 +1,13 @@
+{
+  "type": "record",
+  "name": "PaymentRecord",
+  "namespace": "com.company.payment.avro",
+  "fields": [
+    {"name": "pkey", "type": "string"},
+    {"name": "lfk", "type": {"type": "array", "items": "string"}},
+    {"name": "rfk", "type": {"type": "array", "items": "string"}},
+    {"name": "ss", "type": "string"},
+    {"name": "event_initiating_timestamp", "type": "long"},
+    {"name": "payload", "type": "string"}
+  ]
+}

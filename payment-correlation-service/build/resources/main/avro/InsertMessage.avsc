@@ -1,0 +1,14 @@
+{
+  "type": "record",
+  "name": "InsertMessage",
+  "namespace": "com.company.payment.avro",
+  "fields": [
+    {"name": "surrogate_key", "type": "string"},
+    {"name": "pkey", "type": "string"},
+    {"name": "lfk", "type": {"type": "array", "items": "string"}},
+    {"name": "rfk", "type": {"type": "array", "items": "string"}},
+    {"name": "ss", "type": "string"},
+    {"name": "event_initiating_timestamp", "type": "long"},
+    {"name": "payload", "type": "string"}
+  ]
+}
